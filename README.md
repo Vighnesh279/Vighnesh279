@@ -16,8 +16,9 @@ Here are some ideas to get you started:
 -->
 
 
+
 <h2>🏆 GitHub Trophies</h2>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vighnesh279&theme=onedark&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
-</p>
+<div align="center">
+  <img src="https://github-trophies.vercel.app/?username=Vighnesh279&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="GitHub Trophies"/>
+</div>
